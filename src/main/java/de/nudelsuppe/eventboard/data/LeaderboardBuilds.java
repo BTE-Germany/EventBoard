@@ -22,7 +22,7 @@ public class LeaderboardBuilds {
     private String location;
     private double A;
     private double B;
-    private int base_points;
+    private double base_points;
     private String[] images;
     private String builder_id;
     private String[] judges;
@@ -78,11 +78,11 @@ public class LeaderboardBuilds {
         B = b;
     }
 
-    public int getBase_points() {
+    public double getBase_points() {
         return base_points;
     }
 
-    public void setBase_points(int base_points) {
+    public void setBase_points(double base_points) {
         this.base_points = base_points;
     }
 
